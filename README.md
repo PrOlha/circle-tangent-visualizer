@@ -19,6 +19,6 @@ A C++ geometric solver and 2D visualizer that computes and renders all possible 
 ## Tech Stack
 
 * **Language:** C++17
-* **Graphics & Windowing:** SFML 3.0 (`SFML/Graphics.hpp`)
+* **Graphics & Windowing:** SFML 3.0
 * **Build System:** CMake
 <img width="792" height="631" alt="demo" src="https://github.com/user-attachments/assets/38972313-0ed9-4d5a-8887-6dcd7f75a079" />
